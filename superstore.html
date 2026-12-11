@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Superstore Sales Analysis | Vo Ngoc Bao Tran - Data Analyst Portfolio</title>
+
+<meta name="description" content="Phân tích 51,290 giao dịch Superstore bằng Excel: chiết khấu trên 30% gây lỗ $793.5K. Xem báo cáo PDF và tải file Excel.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="who" href="index.html">
+      <span class="" style="margin-left:0">Vo Ngoc Bao Tran</span>
+      <span>Data Analyst</span>
+    </a>
+
+    <nav aria-label="Điều hướng">
+      <!-- <a href="index.html">Tất cả dự án</a> -->
+      <a href="#phat-hien">Phát hiện chính</a>
+      <a href="#tai-lieu">Báo cáo và file Excel</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<div class="wrap">
+
+  <a class="back" href="index.html">Quay lại danh sách dự án</a>
+
+  <!-- HERO SECTION -->
+  <div class="hero">
+
+    <div>
+      <h1>Chiết khấu trên 30% đã xóa $793.5K lợi nhuận</h1>
+
+      <p class="lead">
+        Mình phân tích 51,290 giao dịch của chuỗi bán lẻ Superstore (2011–2014) bằng Excel để tìm ra doanh thu tăng ở đâu mà lợi nhuận lại mất đi ở đó.
+      </p>
+
+      <div class="btns">
+        <a class="btn main" href="#tai-lieu">Xem báo cáo</a>
+
+        <a class="btn alt" href="Superstore_Data_Analysis_Project_final.xlsx" download>
+          Tải file Excel
+        </a>
+      </div>
+    </div>
+
+    <figure class="chart" role="img" aria-label="Biểu đồ cột: profit margin theo mức chiết khấu. Không giảm giá 25.3 phần trăm, 1 đến 10 phần trăm là 17.3, 11 đến 20 phần trăm là 9.9, 21 đến 30 phần trăm là âm 5.5, trên 30 phần trăm là âm 51.3.">
+
+      <h2>Profit margin theo mức chiết khấu</h2>
+
+      <p>Giảm càng sâu, lợi nhuận càng mỏng rồi chuyển sang lỗ.</p>
+
+      <div class="plot" aria-hidden="true">
+        <div class="col">
+          <div class="bar pos" style="--v:25.3"></div>
+          <div class="val" style="--v:25.3">25.3%</div>
+        </div>
+
+        <div class="col">
+          <div class="bar pos" style="--v:17.3"></div>
+          <div class="val" style="--v:17.3">17.3%</div>
+        </div>
+
+        <div class="col">
+          <div class="bar pos" style="--v:9.9"></div>
+          <div class="val" style="--v:9.9">9.9%</div>
+        </div>
+
+        <div class="col">
+          <div class="bar neg" style="--v:5.5"></div>
+          <div class="val" style="--v:5.5">−5.5%</div>
+        </div>
+
+        <div class="col">
+          <div class="bar neg" style="--v:51.3"></div>
+          <div class="val" style="--v:51.3">−51.3%</div>
+        </div>
+      </div>
+
+      <div class="xl" aria-hidden="true">
+        <b>0%</b>
+        <b>1–10%</b>
+        <b>11–20%</b>
+        <b>21–30%</b>
+        <b>&gt;30%</b>
+      </div>
+
+    </figure>
+  </div>
+
+  <!-- KEY FINDINGS -->
+  <section id="phat-hien">
+
+    <h2 class="s">Bốn phát hiện chính</h2>
+
+    <ul class="finds">
+
+      <li>
+        <strong>Sales tăng gấp đôi, margin gần như đứng yên</strong>
+        <p>
+          Sales từ $2.26M lên $4.30M (khoảng +24% mỗi năm) nhưng margin chỉ dao động quanh 11–12%. Tăng trưởng đến từ bán nhiều hơn, chưa phải bán lời hơn.
+        </p>
+      </li>
+
+      <li>
+        <strong>Chiết khấu trên 30% gây lỗ $793.5K</strong>
+        <p>
+          Nhóm này chỉ chiếm 20% số dòng và 12% doanh thu, nhưng làm mất khoảng 54% tổng lợi nhuận $1.47M của cả giai đoạn.
+        </p>
+      </li>
+
+      <li>
+        <strong>Lỗ dồn vào vài điểm cụ thể</strong>
+        <p>
+          Sub-category Tables (−$64K), thị trường EMEA (margin 5.4%), vùng Southeast Asia (margin 2.0%) và các nước như Turkey (−$98K), Nigeria (−$81K).
+        </p>
+      </li>
+
+      <li>
+        <strong>Doanh thu dồn về cuối năm</strong>
+        <p>
+          Quý 4 chiếm 34% doanh thu cả năm, quý 1 chỉ 15.7%. Cuối năm cần kiểm soát giảm giá chặt hơn vì dễ phát sinh khuyến mãi sâu.
+        </p>
+      </li>
+
+    </ul>
+  </section>
+
+  <!-- REPORT AND FILES -->
+  <section id="tai-lieu">
+
+    <h2 class="s">Báo cáo insight (PDF)</h2>
+
+    <div class="btns" style="margin-bottom:20px">
+
+      <a class="btn main" href="Superstore_Insight_Report.pdf" target="_blank" rel="noopener">
+        Mở PDF ở tab mới
+      </a>
+
+      <a class="btn alt" href="Superstore_Data_Analysis_Project_final.xlsx" download>
+        Tải file Excel
+      </a>
+
+    </div>
+
+    <div class="viewer">
+
+      <object
+        data="Superstore_Insight_Report.pdf#view=FitH"
+        type="application/pdf"
+        aria-label="Báo cáo Superstore Insight dạng PDF">
+
+        <div class="fallback">
+          <p>Trình duyệt này không hiển thị PDF trực tiếp trong trang.</p>
+
+          <a class="btn main" href="Superstore_Insight_Report.pdf" target="_blank" rel="noopener">
+            Mở báo cáo PDF
+          </a>
+        </div>
+
+      </object>
+
+    </div>
+  </section>
+
+  <!-- EXCEL WORKBOOK -->
+  <section id="file-excel">
+
+    <h2 class="s">Bên trong file Excel</h2>
+
+    <p class="lead" style="margin-bottom:20px">
+      From raw data to actionable insights — khám phá toàn bộ quy trình phân tích trên Excel, từ dữ liệu thô, làm sạch và xử lý dữ liệu đến xây dựng dashboard tương tác.
+    </p>
+
+    <ul class="sheets">
+
+      <li>
+        <b>Home</b>
+        <span>
+          Trang giới thiệu dự án và điều hướng giữa các sheet.
+        </span>
+      </li>
+
+      <li>
+        <b>Dashboard</b>
+        <span>
+          Dashboard tương tác gồm 7 biểu đồ và các KPI chính, cho phép lọc theo Year và Market để khám phá xu hướng kinh doanh.
+        </span>
+      </li>
+
+      <li>
+        <b>Data_Analysis</b>
+        <span>
+          Các bảng phân tích chi tiết về doanh thu, lợi nhuận và profit margin theo thời gian, sản phẩm, thị trường và khu vực.
+        </span>
+      </li>
+
+      <li>
+        <b>Formula_Guide</b>
+        <span>
+          Giải thích các công thức Excel quan trọng, giúp người xem hiểu và kiểm tra logic tính toán.
+        </span>
+      </li>
+
+      <li>
+        <b>Data_Clean</b>
+        <span>
+          51,290 giao dịch đã được làm sạch và bổ sung các trường phân loại, phục vụ quá trình phân tích.
+        </span>
+      </li>
+
+      <li>
+        <b>Raw_Data</b>
+        <span>
+          Dữ liệu nguồn ban đầu được giữ nguyên để đối chiếu và đảm bảo tính nhất quán.
+        </span>
+      </li>
+
+      <li>
+        <b>Calc_Lists</b>
+        <span>
+          Các danh sách tham chiếu và bảng hỗ trợ tính toán, tổng hợp dữ liệu theo quốc gia và khu vực.
+        </span>
+      </li>
+
+    </ul>
+
+    <div class="btns" style="margin-top:24px">
+      <a class="btn main" href="Superstore_Data_Analysis_Project_final.xlsx" download>
+        Tải toàn bộ file Excel
+      </a>
+    </div>
+
+  </section>
+
+</div>
+</main>
+
+<!-- FOOTER -->
+<footer>
+  <div class="wrap">
+
+    <div>
+      <a href="mailto:tranvnb@gmail.com">Email</a>
+
+      <a href="https://www.linkedin.com/in/tran-vo-ngoc-bao/">
+        LinkedIn
+      </a>
+
+      <a href="https://github.com/btransemafor">
+        GitHub
+      </a>
+    </div>
+
+    <p>© 2026 Vo Ngoc Bao Tran. Data Analyst Portfolio.</p>
+
+  </div>
+</footer>
+
+</body>
+</html>
+```
